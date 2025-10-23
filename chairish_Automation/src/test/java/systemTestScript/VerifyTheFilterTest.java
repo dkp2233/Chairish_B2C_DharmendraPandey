@@ -24,7 +24,7 @@ public class VerifyTheFilterTest extends BaseClass {
 		fp.getFurnitureLink().click();
 		
 		/*close Invitation Popup but this popup some time come only */
-		driver.findElement(By.xpath("//div[@id='js-chairish-email-modal']/descendant::span")).click();
+		//driver.findElement(By.xpath("//div[@id='js-chairish-email-modal']/descendant::span")).click();
 	
 		
 		/*goto category option click into new arrivals products*/

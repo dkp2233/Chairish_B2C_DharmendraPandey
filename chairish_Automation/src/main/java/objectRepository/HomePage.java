@@ -29,23 +29,21 @@ public class HomePage {
 	@FindBy(xpath="//span[@class='cicon cicon-shoppingbag-stroke']")
 	private WebElement cartIconLink;
 	
+	@FindBy(xpath="//div[text()='My Favorites']")
+	private WebElement myFavoritesItem;
+	
 	
 	@FindBy(xpath="//span[@class='cicon cicon-heart-stroke']")
-	private WebElement favoriteIconLink;
-	
-	
-	@FindBy(xpath="//span[@class='cicon cicon-heart-stroke']")
-	private WebElement favoriteItem;
+	private WebElement favoritesSectionLink;
 	
 	
 	
-
-	public WebElement getFavoriteItem() {
-		return favoriteItem;
+	public WebElement getMyFavoritesItem() {
+		return myFavoritesItem;
 	}
 
-	public WebElement getFavoriteIconLink() {
-		return favoriteIconLink;
+	public WebElement getFavoritesSectionLink() {
+		return favoritesSectionLink;
 	}
 
 	public WebElement getCartIconLink() {

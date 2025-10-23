@@ -3,17 +3,6 @@
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="integrationTestScript.CheckProductDetailsTest">
-        <methods>
-          <include name="configAM"/>
-          <include name="configBS"/>
-          <include name="configBC"/>
-          <include name="configAS"/>
-          <include name="configAC"/>
-          <include name="checkOrderHistoryTest"/>
-          <include name="configBM"/>
-        </methods>
-      </class> <!-- integrationTestScript.CheckProductDetailsTest -->
       <class name="integrationTestScript.AddProdctIntoCartTest">
         <methods>
           <include name="configAM"/>
@@ -25,39 +14,6 @@
           <include name="configBM"/>
         </methods>
       </class> <!-- integrationTestScript.AddProdctIntoCartTest -->
-      <class name="systemTestScript.VerifyTheFilterTest">
-        <methods>
-          <include name="configAM"/>
-          <include name="verifyFilterInProductTest"/>
-          <include name="configBC"/>
-          <include name="configBS"/>
-          <include name="configAC"/>
-          <include name="configAS"/>
-          <include name="configBM"/>
-        </methods>
-      </class> <!-- systemTestScript.VerifyTheFilterTest -->
-      <class name="systemTestScript.VerifyFavoritesFunctionalityTest">
-        <methods>
-          <include name="configAM"/>
-          <include name="verifyFavoritesFunctionalityTest"/>
-          <include name="configBS"/>
-          <include name="configBC"/>
-          <include name="configAS"/>
-          <include name="configAC"/>
-          <include name="configBM"/>
-        </methods>
-      </class> <!-- systemTestScript.VerifyFavoritesFunctionalityTest -->
-      <class name="systemTestScript.VerifyCheckPointProcessTest">
-        <methods>
-          <include name="configAM"/>
-          <include name="configBC"/>
-          <include name="configBS"/>
-          <include name="configAS"/>
-          <include name="configAC"/>
-          <include name="verifyCheckPointProcessTest"/>
-          <include name="configBM"/>
-        </methods>
-      </class> <!-- systemTestScript.VerifyCheckPointProcessTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

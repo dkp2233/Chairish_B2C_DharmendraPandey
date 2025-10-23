@@ -21,7 +21,7 @@ import objectRepository.HomePage;
 @Listeners(genericUtility.ListenerUtility.class)
 public class CheckProductDetailsTest extends BaseClass {
 	@Test
-	public void checkOrderHistoryTest() throws EncryptedDocumentException, IOException {
+	public void checkProductDetailsTest() throws EncryptedDocumentException, IOException {
 		/*use implicitly wait for load element into WebPage*/
 		WebDriverUtility wlib=new WebDriverUtility();
 		wlib.waitForPageToLoad(driver);

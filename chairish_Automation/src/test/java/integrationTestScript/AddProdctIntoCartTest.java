@@ -32,8 +32,9 @@ public class AddProdctIntoCartTest extends BaseClass {
 		HomePage hp=new HomePage(driver);
 		hp.getSearchTextField().sendKeys(productCategory,Keys.ENTER);
 		
-		/*choose any similar product and add to cart*/
-		driver.findElement(By.xpath("//a[contains(@href,'/collection/"+productCategory+"/new')]")).click();
+		/*choose any similar product and add to cart using javascriptexecuter*/
+		WebElement similarProductEle = driver.findElement(By.xpath("//a[contains(@href,'/collection/"+productCategory+"/new')]"));
+		wlib.useJavascriptExcecuterForClicktheElement(driver, similarProductEle);
 		
 		/*choose particular productName from excel*/
 		String productName = eLib.getDataFromExcelFile("Product", 1, 1);
@@ -68,6 +69,7 @@ public class AddProdctIntoCartTest extends BaseClass {
 		Assert.assertTrue(cartItemName.contains(productName),"Product is not added to the cart");
 		Reporter.log("Product is added to the cart",true);
 		ListenerUtility.test.log(Status.PASS, "Product is added to the cart");
+		Thread.sleep(2000);
 		
 	}
 

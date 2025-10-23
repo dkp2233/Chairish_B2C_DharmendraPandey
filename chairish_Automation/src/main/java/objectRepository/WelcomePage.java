@@ -30,10 +30,11 @@ public class WelcomePage {
 		return loginLink;
 	}
 
-	public void gotoLogin() {
+	public void gotoLogin() throws InterruptedException {
 		logInDropDown.click();
 		Actions ac=new Actions(driver);
 		ac.moveToElement(loginLink).perform();
+		Thread.sleep(3000);
 		loginLink.click();
 	}
 

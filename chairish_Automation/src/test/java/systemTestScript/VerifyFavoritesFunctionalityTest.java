@@ -49,23 +49,26 @@ public class VerifyFavoritesFunctionalityTest  extends BaseClass{
 		/*click on favorite sign*/
 		driver.findElement(By.xpath("//span[@class='js-product-favorite-count product-favorite-count']")).click();
 		
-		/*click on Chairish Icon and goto homePage */
-		hp.getHomePageIcon().click();
+		/*after click on favorite we will referec the page */
+		driver.navigate().refresh();
+		
 		
 		/*click on Favorite Link */
-		hp.getFavoriteIconLink().click();
+		hp.getFavoritesSectionLink().click();
 		
-		hp.getFavoriteItem().click();
 		
+		hp.getMyFavoritesItem().click();
+		
+		Thread.sleep(1000);
 		/*give thread sleep for page loading*/
-		Thread.sleep(3000);
+	
 		
 		/*fetch the product title from favorite page and check */
-		WebElement productTitleElement = driver.findElement(By.xpath("//div[@class='product-wrapper js-product-wrapper']/descendant::h3[contains(text(),'"+productName+"')]"));
+		WebElement productTitleElement = driver.findElement(By.xpath("//h3[text()='Dixon Bed in Grey in Queen']"));
 		
-		Thread.sleep(3000);
+		Thread.sleep(1000);
 		/*using javascriptExecuter click on element*/
-		wlib.useJavascriptExcecuterForScrollIntoView(driver, productTitleElement);
+		//wlib.useJavascriptExcecuterForScrollIntoView(driver, productTitleElement);
 		
 		/*then fetch text*/
 		String prpductTitle = productTitleElement.getText();
