@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite   name="Suite">
+  <test  name="Test">
+    <classes>
+      <class name="smokeTestScript.VerifyPurchaseProducts_Test"/>
+      <class name="integrationTestScript.AddOfferIntoProductTest"/>
+      <class name="integrationTestScript.AddProdctIntoCartTest"/>
+      <class name="integrationTestScript.CheckProductDetailsTest"/>
+      <class name="smokeTestScript.VerifyOfferIsApplicableOnProduct_SmokeTest"/>
+      <class name="systemTestScript.VerifyCheckPointProcessTest"/>
+      <class name="smokeTestScript.VerifyUserAbleTOCheckFavoritesIteam_Test"/>
+      <class name="systemTestScript.VerifyFavoritesFunctionalityTest"/>
+      <class name="systemTestScript.VerifyTheFilterTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

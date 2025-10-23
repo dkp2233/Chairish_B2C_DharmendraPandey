@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="tests" thread-count="3">
+	<test  name="Test1">
+		<classes>
+			<class name="smokeTestScript.VerifyPurchaseProducts_Test" />
+		</classes>
+	</test>
+	<test name="test2">
+		<classes>
+			<class name="smokeTestScript.VerifyOfferIsApplicableOnProduct_SmokeTest" />
+		</classes>
+	</test>
+	<test name="test3">
+		<classes>
+			<class name="smokeTestScript.VerifyUserAbleTOCheckFavoritesIteam_Test" />
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->
